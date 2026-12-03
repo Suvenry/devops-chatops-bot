@@ -1,0 +1,12 @@
+# Gizli açarlar və mühit dəyişənləri
+.env
+
+# Python keş və virtual mühit qovluqları
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Redaktor və sistem faylları
+.vscode/
+.DS_Store
